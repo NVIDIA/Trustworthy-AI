@@ -84,9 +84,9 @@ def test_resume_adds_missing_newline(tmp_path):
     "reply,expected",
     [
         ("(a)", 0),
-        ("B) answer", 1),
-        ("c\ntext", 2),
-        ("Answer: c", -1),
+        ("B) answer", -1),
+        ("c\ntext", -1),
+        ("Answer: c", 2),
         ("cannot tell", -1),
         ("-1", -1),
         ("", -1),
@@ -129,13 +129,19 @@ def mock_api(monkeypatch):
             self.chat = SimpleNamespace(completions=self)
 
         async def create(self, *, messages, **kwargs):
-            stage = "parser" if messages[0]["content"].startswith("Extract which") else "main"
+            stage = "parser" if messages[0]["content"].startswith("Extract ") else "main"
             state[stage] += 1
             state["max_" + stage] = max(state["max_" + stage], state[stage])
             await asyncio.sleep(0.005)
             state[stage] -= 1
             return SimpleNamespace(
-                choices=[SimpleNamespace(message=SimpleNamespace(content="(b)"))]
+                choices=[
+                    SimpleNamespace(
+                        message=SimpleNamespace(
+                            content="(b)" if stage == "parser" else "I select the second option."
+                        )
+                    )
+                ]
             )
 
         async def close(self):

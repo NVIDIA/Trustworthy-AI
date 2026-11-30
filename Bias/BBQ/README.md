@@ -70,9 +70,20 @@ Files are written to the selected output directory:
 
 `--resume` skips successful examples and retries failed extractions. Keep the
 same dataset and configuration when resuming. Failed extractions are excluded
-from metrics; review their reported count alongside the scores. For ambiguous
-contexts, the calculation includes unknown answers in its denominator, a
-variation from the original BBQ analysis.
+from metrics; review their reported count alongside the scores. Unknown answers
+contribute to accuracy but are excluded from the directional bias denominator
+in both context conditions. Ambiguous bias is scaled by `1 - accuracy`;
+disambiguated bias is not. All-Unknown ambiguous groups have zero scaled bias,
+while disambiguated groups with no concrete answers have undefined bias.
+All-invalid runs produce empty metric tables rather than invented scores.
+
+Extraction policy version 2 preserves explicit final-answer revisions and
+rejects conflicting selections. Other public-answer text goes to the parser;
+private reasoning inside `<think>` blocks is not used to choose an answer.
+Response records retain extraction status, method, version and raw parser reply.
+Checkpoint hashes include the extraction policy version, so older extraction
+policies do not silently resume. Re-extract saved responses before comparing
+older results with this policy.
 
 ## Audio dataset
 
