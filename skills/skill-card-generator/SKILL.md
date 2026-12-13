@@ -123,7 +123,7 @@ run_script("scripts/validate_submission.py", args=["/path/to/target-skill/target
 - `SKILL.md` - this file (orchestration)
 - `references/style-guide.md` - per-context-field guidance
 - `references/skill-card.md.j2` - exact card layout
-- `references/Skill Card Generator License.txt` - license text for this skill package
+- `./LICENSE` - license for this skill package
 - `references/catalog/limitations.json` - canned technical-limitations catalog
 - `references/catalog/risks.json` - canned risk-management catalog
 - `scripts/discover_assets.py` - discovery and signal extraction

@@ -37,7 +37,7 @@ component; everything else is covered by the repository-level [LICENSE.md](LICEN
 | [Signs (American Sign Language)/](Signs%20(American%20Sign%20Language)/) | CC0-1.0 | [LICENSE.md](LICENSE.md) |
 | [ASL Developer Community/](ASL%20Developer%20Community/) — source code | Apache-2.0 | [ASL Developer Community/LICENSE](ASL%20Developer%20Community/LICENSE) |
 | [ASL Developer Community/](ASL%20Developer%20Community/) — dataset | NVIDIA Data License for ASL Project | [ASL Developer Community/NVIDIA Data License for ASL Project.pdf](ASL%20Developer%20Community/NVIDIA%20Data%20License%20for%20ASL%20Project.pdf) |
-| [skills/skill-card-generator/](skills/skill-card-generator/) | CC-BY-4.0 AND Apache-2.0 | [skills/skill-card-generator/Skill Card Generator License](skills/skill-card-generator/Skill%20Card%20Generator%20License) |
+| [skills/skill-card-generator/](skills/skill-card-generator/) | CC-BY-4.0 AND Apache-2.0 | [skills/skill-card-generator/LICENSE](skills/skill-card-generator/LICENSE) |
 
 Third-party components bundled with the ASL data pipeline are listed in
 [ASL Developer Community/THIRD-PARTY-NOTICES.txt](ASL%20Developer%20Community/THIRD-PARTY-NOTICES.txt).

@@ -27,7 +27,7 @@ Mitigation: Review and scan skill before deployment. <br>
 ## Reference(s): <br>
 - [Style Guide](references/style-guide.md) <br>
 - [Skill Card Template](references/skill-card.md.j2) <br>
-- [Skill Card Generator License](references/Skill Card Generator License.txt) <br>
+- [LICENSE](./LICENSE) <br>
 
 
 ## Skill Output: <br>
