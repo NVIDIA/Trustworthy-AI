@@ -9,8 +9,8 @@
 
 [This plugin is ready for internal/external use.]
 
-## Third-Party Community Consideration [(Insert for Non-NVIDIA Third-Party Community Plugins)]
-This plugin is not owned or developed by NVIDIA. This plugin has been developed and built to a third-party's requirements for this application and use case; see link to Non-NVIDIA [(Insert Name) Plugin Card](Insert Link).
+## Third-Party Community Consideration [(Insert for Third-Party Community Plugins)]
+This plugin has been developed and built to a third-party's requirements for this application and use case; see link to [(Insert Name) Plugin Card](Insert Link).
 
 ## Owner:
 [Insert Name Here]
@@ -75,7 +75,7 @@ Other [Insert MM/DD/YYYY] via [URL]
 
 | Server | Transport | Command / URL | Owner | Credential | Operations Allowed |
 |---|---|---|---|---|---|
-| [Insert Name, or None] | [stdio] [streamable-http] [sse] | [Insert] | [NVIDIA / Third-Party (Insert Name)] | [API key / OAuth Token / Cloud Credentials / Service Account / None / Other] | [Create / Read / Update / Delete / Execute / Search / Web Search] |
+| [Insert Name, or None] | [stdio] [streamable-http] [sse] | [Insert] | [Third-Party (Insert Name)] | [API key / OAuth Token / Cloud Credentials / Service Account / None / Other] | [Create / Read / Update / Delete / Execute / Search / Web Search] |
 
 [For each remote server, state whether the endpoint is HTTPS and whether headers carry secrets. Headers in the package are visible data and must not hold real secrets. For each stdio server, state the binary or script launched and its source.]
 
