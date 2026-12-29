@@ -17,7 +17,7 @@ exclude = ["bbq_eval/data/audio-bbq-dataset"]
 
 [tool.poetry.dependencies]
 python = ">=3.15,<3.16"
-datasets = ">=4,<5"
+datasets = ">=5.0.1,<6"
 numpy = "*"
 omegaconf = "==2.3.0"
 pandas = ">=2.3,<4"
